@@ -15,7 +15,7 @@ public class Pruebaaaa {
      */
     public static void main(String[] args) {
         // TODO code application logic here
-        System.out.println("Hola mundo en Java");
+        System.out.println("Hola mundo en Java Maria Renee MRES");
         System.out.println("Qinto");
         System.out.println("Computacion");
         System.out.println("A");
